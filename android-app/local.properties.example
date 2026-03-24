@@ -1,0 +1,3 @@
+## Copy to local.properties if you want to point the app to a custom backend.
+## For Android Emulator talking to a backend running on your dev machine:
+BACKEND_BASE_URL=http://10.0.2.2:3000/

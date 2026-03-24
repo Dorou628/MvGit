@@ -1,0 +1,14 @@
+node_modules/
+.idea/
+.gradle/
+build/
+**/build/
+local.properties
+.DS_Store
+Thumbs.db
+backend/data/
+backend/.env
+backend/.vercel/
+android-app/.kotlin/
+android-app/.gradle/
+android-app/local.properties
